@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="44" />
+    <node id="45" />
+    <node id="64" />
+    <node id="466" />
+    <node id="597" />
+    <node id="4847" />
+    <node id="407" />
+    <node id="4364" />
+    <node id="498" />
+    <node id="560" />
+    <node id="577" />
+    <node id="582" />
+    <node id="3637" />
+    <node id="4693" />
+    <node id="5644" />
+    <node id="6665" />
+    <node id="7400" />
+    <node id="7403" />
+    <edge source="44" target="45" />
+    <edge source="64" target="466" />
+    <edge source="64" target="597" />
+    <edge source="64" target="4847" />
+    <edge source="466" target="597" />
+    <edge source="466" target="4847" />
+    <edge source="597" target="4847" />
+    <edge source="407" target="4364" />
+    <edge source="498" target="560" />
+    <edge source="577" target="582" />
+    <edge source="3637" target="4693" />
+    <edge source="5644" target="6665" />
+    <edge source="7400" target="7403" />
+  </graph>
+</graphml>

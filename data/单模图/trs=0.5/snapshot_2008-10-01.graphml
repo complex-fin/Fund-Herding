@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="44" />
+    <node id="45" />
+    <node id="64" />
+    <node id="407" />
+    <node id="522" />
+    <node id="4631" />
+    <node id="400" />
+    <node id="520" />
+    <node id="592" />
+    <node id="596" />
+    <node id="597" />
+    <node id="415" />
+    <node id="2936" />
+    <node id="502" />
+    <node id="2036" />
+    <node id="554" />
+    <node id="572" />
+    <node id="577" />
+    <node id="582" />
+    <node id="1094" />
+    <node id="1151" />
+    <node id="1166" />
+    <node id="1544" />
+    <node id="1607" />
+    <node id="1608" />
+    <node id="1671" />
+    <node id="7687" />
+    <node id="1720" />
+    <node id="2950" />
+    <node id="1923" />
+    <node id="1924" />
+    <node id="4364" />
+    <node id="4847" />
+    <edge source="44" target="45" />
+    <edge source="64" target="407" />
+    <edge source="64" target="522" />
+    <edge source="64" target="4631" />
+    <edge source="400" target="520" />
+    <edge source="400" target="592" />
+    <edge source="400" target="596" />
+    <edge source="400" target="597" />
+    <edge source="520" target="592" />
+    <edge source="520" target="596" />
+    <edge source="520" target="597" />
+    <edge source="592" target="596" />
+    <edge source="592" target="597" />
+    <edge source="596" target="597" />
+    <edge source="415" target="2936" />
+    <edge source="502" target="2036" />
+    <edge source="554" target="572" />
+    <edge source="577" target="582" />
+    <edge source="1094" target="1151" />
+    <edge source="1166" target="1544" />
+    <edge source="1607" target="1608" />
+    <edge source="1671" target="7687" />
+    <edge source="1720" target="2950" />
+    <edge source="1923" target="1924" />
+    <edge source="4364" target="4847" />
+  </graph>
+</graphml>

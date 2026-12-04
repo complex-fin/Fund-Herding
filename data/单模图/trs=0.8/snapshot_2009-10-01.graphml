@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="44" />
+    <node id="45" />
+    <node id="400" />
+    <node id="466" />
+    <node id="498" />
+    <node id="552" />
+    <node id="560" />
+    <node id="592" />
+    <node id="597" />
+    <node id="1079" />
+    <node id="407" />
+    <node id="493" />
+    <node id="501" />
+    <node id="537" />
+    <node id="548" />
+    <node id="412" />
+    <node id="2936" />
+    <node id="472" />
+    <node id="554" />
+    <node id="572" />
+    <node id="577" />
+    <node id="582" />
+    <node id="1607" />
+    <node id="1608" />
+    <node id="1923" />
+    <node id="1924" />
+    <node id="4364" />
+    <node id="4847" />
+    <node id="4366" />
+    <node id="7400" />
+    <node id="7403" />
+    <edge source="44" target="45" />
+    <edge source="400" target="466" />
+    <edge source="400" target="498" />
+    <edge source="400" target="552" />
+    <edge source="400" target="560" />
+    <edge source="400" target="592" />
+    <edge source="400" target="597" />
+    <edge source="400" target="1079" />
+    <edge source="466" target="472" />
+    <edge source="466" target="498" />
+    <edge source="466" target="552" />
+    <edge source="466" target="560" />
+    <edge source="466" target="592" />
+    <edge source="466" target="597" />
+    <edge source="466" target="1079" />
+    <edge source="498" target="552" />
+    <edge source="498" target="560" />
+    <edge source="498" target="592" />
+    <edge source="498" target="597" />
+    <edge source="498" target="1079" />
+    <edge source="552" target="560" />
+    <edge source="552" target="592" />
+    <edge source="552" target="597" />
+    <edge source="552" target="1079" />
+    <edge source="560" target="472" />
+    <edge source="560" target="592" />
+    <edge source="560" target="597" />
+    <edge source="560" target="1079" />
+    <edge source="592" target="597" />
+    <edge source="592" target="1079" />
+    <edge source="597" target="1079" />
+    <edge source="1079" target="472" />
+    <edge source="407" target="493" />
+    <edge source="407" target="501" />
+    <edge source="407" target="537" />
+    <edge source="407" target="548" />
+    <edge source="501" target="537" />
+    <edge source="501" target="548" />
+    <edge source="537" target="548" />
+    <edge source="412" target="2936" />
+    <edge source="554" target="572" />
+    <edge source="577" target="582" />
+    <edge source="1607" target="1608" />
+    <edge source="1923" target="1924" />
+    <edge source="4364" target="4847" />
+    <edge source="4847" target="4366" />
+    <edge source="7400" target="7403" />
+  </graph>
+</graphml>

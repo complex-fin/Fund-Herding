@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="41" />
+    <node id="45" />
+    <node id="591" />
+    <node id="2229" />
+    <node id="2270" />
+    <node id="88" />
+    <node id="573" />
+    <node id="550" />
+    <node id="2227" />
+    <node id="587" />
+    <node id="1161" />
+    <node id="1720" />
+    <node id="1798" />
+    <node id="1825" />
+    <node id="592" />
+    <node id="596" />
+    <node id="4364" />
+    <node id="1094" />
+    <node id="1151" />
+    <node id="1934" />
+    <node id="1941" />
+    <node id="1925" />
+    <node id="2237" />
+    <edge source="41" target="45" />
+    <edge source="41" target="591" />
+    <edge source="41" target="2229" />
+    <edge source="45" target="2270" />
+    <edge source="591" target="550" />
+    <edge source="591" target="1720" />
+    <edge source="591" target="1798" />
+    <edge source="591" target="1825" />
+    <edge source="591" target="2227" />
+    <edge source="591" target="2229" />
+    <edge source="2229" target="1925" />
+    <edge source="88" target="573" />
+    <edge source="550" target="2227" />
+    <edge source="2227" target="1798" />
+    <edge source="2227" target="1941" />
+    <edge source="587" target="1161" />
+    <edge source="1161" target="1934" />
+    <edge source="1798" target="1941" />
+    <edge source="592" target="596" />
+    <edge source="592" target="4364" />
+    <edge source="596" target="4364" />
+    <edge source="1094" target="1151" />
+    <edge source="1941" target="2237" />
+  </graph>
+</graphml>
